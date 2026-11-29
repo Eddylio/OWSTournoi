@@ -7220,6 +7220,78 @@
       "result": "D",
       "champion": "Milio",
       "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-04",
+      "id": "ta1XN8oiMOJoWOPDbUobbh3l65Q4jg1Zv7379mBx9eM=",
+      "playedAt": "2026-11-28T12:41:17.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Rakan",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-03",
+      "id": "ta1XN8oiMOL_5mMU3PWhuct4q06oIX37bZrX_afWRf0=",
+      "playedAt": "2026-11-28T14:35:19.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Ezreal",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-16",
+      "id": "ta1XN8oiMOLvnXvu2YRZqdb1PsceLMRHQ7F4Ddk2AL4=",
+      "playedAt": "2026-11-28T15:26:17.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Aurora",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-04",
+      "id": "ta1XN8oiMOJqGFqDvyw8sIFEixYqC78FonV2Lf8LT2U=",
+      "playedAt": "2026-11-28T15:53:28.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Thresh",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-04",
+      "id": "ta1XN8oiMOJb0rW5XbyBe7bUS7RvBbICuENymfmwgXk=",
+      "playedAt": "2026-11-28T20:27:33.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Braum",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-04",
+      "id": "ta1XN8oiMOLaiIPLYZtHienN4o9dav35jggCcVWEbzU=",
+      "playedAt": "2026-11-28T21:12:47.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Thresh",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-04",
+      "id": "ta1XN8oiMOKrqyPUJp9gvyodHwVcLH0-igsrzm9IHPk=",
+      "playedAt": "2026-11-28T22:50:31.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Thresh",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-04",
+      "id": "ta1XN8oiMOJbgcNIL6Fh-ptPBtSEJHVp_QOdFazjYuc=",
+      "playedAt": "2026-11-28T23:53:01.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Nami",
+      "source": "opgg-structured-history"
     }
   ]
 }
