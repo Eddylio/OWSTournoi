@@ -8150,6 +8150,15 @@
     },
     {
       "playerId": "joueur-15",
+      "id": "ta1XN8oiMOI9EubOuDndaGIpUsI0oqjjbagAAZn5yM8=",
+      "playedAt": "2026-12-04T20:16:31.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
       "id": "ta1XN8oiMOJTfApRKDaXdvEx0DxZ65csf_AawoQ7vuM=",
       "playedAt": "2026-12-04T21:38:02.000Z",
       "queueId": 420,
@@ -8222,6 +8231,15 @@
     },
     {
       "playerId": "joueur-11",
+      "id": "ta1XN8oiMOJuJIUf923HCyFUQyTL2MhDFCsPUgyszPE=",
+      "playedAt": "2026-12-05T09:43:24.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
       "id": "ta1XN8oiMOLOg-MUbsPwgkwcsYb4KliScaVsbiUp_tk=",
       "playedAt": "2026-12-05T10:11:36.000Z",
       "queueId": 420,
@@ -8257,6 +8275,15 @@
       "source": "opgg-structured-history"
     },
     {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOJX6fCONGFwz3dH8UE7mykLtP65p--D3_U=",
+      "playedAt": "2026-12-05T11:43:49.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Caitlyn",
+      "source": "opgg-structured-history"
+    },
+    {
       "playerId": "joueur-03",
       "id": "ta1XN8oiMOJBG9DWx3301dVswBZ6uUteInH23ees2aM=",
       "playedAt": "2026-12-05T12:10:26.000Z",
@@ -8281,6 +8308,285 @@
       "queueId": 420,
       "result": "V",
       "champion": "Urgot",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOL0XvSG_qbxOqXakyyvyUVEQ2Svm34qqrU=",
+      "playedAt": "2026-12-05T15:31:55.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Caitlyn",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-08",
+      "id": "ta1XN8oiMOLw9Pi57xTn3IKetT1s6emN8oy_7wU8BzM=",
+      "playedAt": "2026-12-05T15:35:00.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Locke",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-08",
+      "id": "ta1XN8oiMOLdpIvIGFFdRrcNCpX74alKglK5JzoUZj8=",
+      "playedAt": "2026-12-05T16:08:34.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Locke",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOIXc2MUXW-Pf9a-zGNmc7w-BsRwgJw55sc=",
+      "playedAt": "2026-12-05T16:17:38.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-13",
+      "id": "ta1XN8oiMOKztty2cMq7RK-IfDxaohBCDpCCUyWsHSg=",
+      "playedAt": "2026-12-05T16:33:16.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "RekSai",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-08",
+      "id": "ta1XN8oiMOKKQdsnmsYPZqJujphEdVwoxFr1J25uJqg=",
+      "playedAt": "2026-12-05T16:43:56.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Renekton",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-13",
+      "id": "ta1XN8oiMOIc3H0M1T8OrUKJYTZswEOt-xpBsZzVGiU=",
+      "playedAt": "2026-12-05T17:10:27.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "RekSai",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-08",
+      "id": "ta1XN8oiMOJqxqkvVQWmbWAjdJ2yccNSK3pUhPaEeWQ=",
+      "playedAt": "2026-12-05T17:12:57.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Yone",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-06",
+      "id": "ta1XN8oiMOJbqU8ovO9bcXNYZ8sn46y2VRHiK7dvvHY=",
+      "playedAt": "2026-12-05T17:21:15.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Galio",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-13",
+      "id": "ta1XN8oiMOI6BoE0LWUJYml2cBZjVcBDbYgT8PPjO4A=",
+      "playedAt": "2026-12-05T17:57:10.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "RekSai",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-03",
+      "id": "ta1XN8oiMOLXUzBkVj43kiDGBDdjaI6pXn6XV72QlKs=",
+      "playedAt": "2026-12-05T18:26:14.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Kaisa",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-03",
+      "id": "ta1XN8oiMOJ0kS1Wk1WDQ-QyvxsmbJ_PF9X8uR-TJfk=",
+      "playedAt": "2026-12-05T19:42:15.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Ashe",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-03",
+      "id": "ta1XN8oiMOKjLzsJ06V3O8eKEI7eO481PufWMRjsX0o=",
+      "playedAt": "2026-12-05T20:25:51.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Zed",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-03",
+      "id": "ta1XN8oiMOK8tWE2YybQzViqTA51aHQKatlfx91vaKk=",
+      "playedAt": "2026-12-05T21:40:42.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Jhin",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOJ90h1vRHQIInCzbPQfHwvUin2G9SBO5lo=",
+      "playedAt": "2026-12-05T22:07:09.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-03",
+      "id": "ta1XN8oiMOId5P2EDVKg1bsW0aqYJXfIGpfio-Sq3RA=",
+      "playedAt": "2026-12-05T22:14:54.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Ezreal",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-05",
+      "id": "ta1XN8oiMOLY2BsSHHmVEi313MUgm6mLDlqEYE9dITU=",
+      "playedAt": "2026-12-05T22:33:45.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Smolder",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOLBJVKtIs2zBo_ItI2INbecdHRAc7WGDt0=",
+      "playedAt": "2026-12-05T22:52:37.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-05",
+      "id": "ta1XN8oiMOIwkl1gYTlblZzdBn-GtBfN_gi3_0tVLKs=",
+      "playedAt": "2026-12-05T23:06:53.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Kaisa",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOJks685bVgCK7ONRXPdI1-zORrfBxMKNXA=",
+      "playedAt": "2026-12-05T23:18:01.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Heimerdinger",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-05",
+      "id": "ta1XN8oiMOIUM3FTmFOPm9CBYyrAXKdzTr1RDo6dZIg=",
+      "playedAt": "2026-12-05T23:44:05.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Smolder",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOIfoULs_oKd1gxLwAXHeojr_ZAJk1UeKQg=",
+      "playedAt": "2026-12-06T00:02:20.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-13",
+      "id": "ta1XN8oiMOIGyZzGg-3lTW8X4T1lx9Zl0pEHDtwwLYU=",
+      "playedAt": "2026-12-06T02:21:38.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "RekSai",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-13",
+      "id": "ta1XN8oiMOLGAhYEeTfLhvCHoc0EwD9_9vqvLqEO7NM=",
+      "playedAt": "2026-12-06T03:12:15.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Gwen",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-03",
+      "id": "ta1XN8oiMOJN5z_FhtL7WuCuXNtKuG830tsdt739OU8=",
+      "playedAt": "2026-12-06T08:24:33.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Samira",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-03",
+      "id": "ta1XN8oiMOKpgyrv_-eqvlB8j7FUdVwp562WpHHn6Xo=",
+      "playedAt": "2026-12-06T09:00:37.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Kaisa",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOKN9NUPnGzkJkRc_rmu-2gA63v3PJZea1k=",
+      "playedAt": "2026-12-06T09:27:40.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-03",
+      "id": "ta1XN8oiMOINRrTudgw_YLG_iq2v9RifXSalz2r8pZc=",
+      "playedAt": "2026-12-06T09:58:54.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Caitlyn",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOIx3BIwgBZwZCbxBkfJLrzIyUMu3o4Zeyc=",
+      "playedAt": "2026-12-06T10:12:47.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Yunara",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-03",
+      "id": "ta1XN8oiMOLj5mE6kLHRAOFS1WA7sGInENwCYe2d5pE=",
+      "playedAt": "2026-12-06T10:37:12.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Yunara",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-03",
+      "id": "ta1XN8oiMOJjIpCYoyoOrLSN95vGNC7fR5qYh_gue7Y=",
+      "playedAt": "2026-12-06T13:32:12.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Ryze",
       "source": "opgg-structured-history"
     }
   ]
