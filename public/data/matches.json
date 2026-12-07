@@ -8591,6 +8591,15 @@
     },
     {
       "playerId": "joueur-11",
+      "id": "ta1XN8oiMOKnOr_gMwR58idVv7W9Q-6QW7aA5YZGDYk=",
+      "playedAt": "2026-12-06T10:54:46.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
       "id": "ta1XN8oiMOLEXslPf7mGTS0sznuomaHo2GzNfnmSXhM=",
       "playedAt": "2026-12-06T11:35:23.000Z",
       "queueId": 420,
@@ -8803,6 +8812,15 @@
       "queueId": 420,
       "result": "V",
       "champion": "Milio",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-09",
+      "id": "ta1XN8oiMOJjIGwJOZpBw94y6mn1OxCBi1yyantPFow=",
+      "playedAt": "2026-12-07T19:07:13.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Gwen",
       "source": "opgg-structured-history"
     }
   ]
