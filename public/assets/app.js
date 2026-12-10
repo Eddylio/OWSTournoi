@@ -144,7 +144,7 @@
     const deltas = list.filter(p => typeof p.lpDelta === 'number');
     const lps = deltas.reduce((s,p) => s + p.lpDelta, 0);
     const best = [...list].filter(p => p.games > 0 && typeof p.winrate === 'number').sort((a,b) => b.winrate - a.winrate || b.games - a.games)[0];
-    $('stat-players').innerHTML = `${fmt(list.length)}<span class="metric-mini">/ 17</span>`;
+    $('stat-players').innerHTML = `${fmt(list.length)}<span class="metric-mini">/ ${data.players.length}</span>`;
     $('stat-games').textContent = fmt(games);
     $('stat-lps').textContent = (lps > 0 ? '+' : '') + fmt(lps);
     $('stat-lps').className = 'metric-value ' + (lps > 0 ? 'positive' : lps < 0 ? 'negative' : '');

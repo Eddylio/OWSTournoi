@@ -1,12 +1,12 @@
 # SOLOQ SPRINT — version OP.GG sans clé Riot
 
-Classement SoloQ EUW de 17 joueurs, conçu pour GitHub Pages. Le site présente les rangs et LP, un classement par progression, les parties suivies et les relevés hebdomadaires.
+Classement SoloQ EUW de 14 joueurs, conçu pour GitHub Pages. Le site présente les rangs et LP, un classement par progression, les parties suivies et les relevés hebdomadaires.
 
 **Départ du défi : 31 octobre 2026 à 23:17 (Paris), soit 2026-10-31T22:17:00Z.** Les LP et rangs conservés dans `config/players.json` sont les références du défi. Certaines références sont approximatives, pas des archives garanties à la minute près. Les compteurs commencent à zéro, winrate « None ».
 
 ## À savoir AVANT de publier
 
-- **Aucune clé Riot n'est nécessaire.** L'Action planifiée effectue au plus 17 lectures de **pages publiques** OP.GG, une fois par jour (vers 05:17 UTC). Elle **n'appuie pas sur « En mise à jour »** et ne contourne ni CAPTCHA, ni 403/429, ni protection antibot. Le site affiche l'heure du dernier relevé et conserve les dernières valeurs lisibles quand l'accès échoue.
+- **Aucune clé Riot n'est nécessaire.** L'Action planifiée effectue au plus 14 lectures de **pages publiques** OP.GG, une fois par jour (vers 05:17 UTC). Elle **n'appuie pas sur « En mise à jour »** et ne contourne ni CAPTCHA, ni 403/429, ni protection antibot. Le site affiche l'heure du dernier relevé et conserve les dernières valeurs lisibles quand l'accès échoue.
 - **Collecte publique vérifiée** : lecture des 17 profils validée le 01/11/2026. La structure et la disponibilité d’OP.GG peuvent évoluer. Les anciennes valeurs sont conservées si la lecture échoue.
 - **Conditions OP.GG contradictoires** : le centre d'aide (31/12/2025) dit tolérer généralement le crawling avec attribution et faible charge (<https://help.op.gg/hc/en-us/articles/31091405109401-Can-I-use-OP-GG-data>), mais les conditions du 14/09/2026 interdisent le scraping et les scripts automatisés (<https://op.gg/fr/lol/policies/agreement>). Il incombe au propriétaire de vérifier l'autorisation d'OP.GG avant d'activer la collecte. Une demande d'autorisation à OP.GG est recommandée.
 - **Parties depuis le départ** : le collecteur lit les parties datées du JSON-LD public OP.GG et conserve leurs identifiants. Il compte uniquement les résultats WIN/LOSE en SOLORANKED dont le début est au moins le 31/10/2026 à 23h17 Paris. Les remakes et les autres modes sont exclus. Les collectes successives sont dédupliquées. Les pages peuvent ne montrer que les dix derniers matchs : les périodes couvertes sont suivies, et un trou d’historique est signalé comme partiel. Une fiche ancienne peut omettre des matchs récents ; la dernière partie disponible est affichée. Aucun total exhaustif n’est garanti au-delà de ce qu’OP.GG publie.
@@ -53,7 +53,7 @@ Site : <http://localhost:8000>.
 - `public/index.html` et `public/assets/` : site responsive
 - `public/data/latest.json` : dernière collecte ou références initiales
 - `public/data/history.json` : progression hebdomadaire
-- `config/players.json` : 17 comptes, lien OP.GG, rang et LP au départ
+- `config/players.json` : 14 comptes actifs, lien OP.GG, rang et LP au départ
 - `scripts/opgg-parser.mjs` : parseur prudent des données SoloQ (ne devine pas les LP)
 - `scripts/sync-opgg.mjs` : lecteur public best-effort, fréquence faible, pas de clé
 - `state/opgg-state.json` : registre des parties, périodes couvertes et derniers rangs
@@ -97,7 +97,7 @@ Les nouvelles entrées sont visibles après le prochain déploiement GitHub Page
 
 **Ne jamais utiliser une clé personnelle Riot pour alimenter le site GitHub Pages public.** Riot réserve la clé personnelle aux usages privés, groupes restreints et tests. Le site public conserve sa collecte OP.GG en attendant une clé de production.
 
-Le script `scripts/riot-private-preview.mjs` permet de tester en local l'API Riot pour les 17 joueurs : rang/LP SoloQ, parties classées SoloQ depuis le 31/10/2026 à 23:17 (Paris), winrate, derniers V/D et champions joués. Il n'écrit qu'un fichier `.private/riot-preview.json` ignoré par Git ; aucune donnée issue de la clé personnelle n'est envoyée sur GitHub Pages. La requête limite volontairement à 100 matchs par joueur : si la limite est atteinte, `historyMayBeIncomplete` vaut `true` et les compteurs doivent être considérés comme partiels. Il exclut les remakes courts. Les taux de requêtes sont limités et le serveur peut renvoyer 429.
+Le script `scripts/riot-private-preview.mjs` permet de tester en local l'API Riot pour les joueurs actifs : rang/LP SoloQ, parties classées SoloQ depuis le 31/10/2026 à 23:17 (Paris), winrate, derniers V/D et champions joués. Il n'écrit qu'un fichier `.private/riot-preview.json` ignoré par Git ; aucune donnée issue de la clé personnelle n'est envoyée sur GitHub Pages. La requête limite volontairement à 100 matchs par joueur : si la limite est atteinte, `historyMayBeIncomplete` vaut `true` et les compteurs doivent être considérés comme partiels. Il exclut les remakes courts. Les taux de requêtes sont limités et le serveur peut renvoyer 429.
 
 ### Utilisation uniquement sur ton ordinateur (Node.js 22+)
 

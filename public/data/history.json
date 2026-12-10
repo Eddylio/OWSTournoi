@@ -10,10 +10,6 @@
           "lpDelta": 0
         },
         {
-          "id": "joueur-02",
-          "lpDelta": 0
-        },
-        {
           "id": "joueur-03",
           "lpDelta": 0
         },
@@ -31,10 +27,6 @@
         },
         {
           "id": "joueur-07",
-          "lpDelta": 0
-        },
-        {
-          "id": "joueur-08",
           "lpDelta": 0
         },
         {
@@ -68,10 +60,6 @@
         {
           "id": "joueur-16",
           "lpDelta": 0
-        },
-        {
-          "id": "joueur-17",
-          "lpDelta": 0
         }
       ]
     },
@@ -88,16 +76,6 @@
           "tier": "PLATINUM",
           "division": "IV",
           "lp": 64
-        },
-        {
-          "id": "joueur-02",
-          "lpDelta": -90,
-          "lpPending": false,
-          "games": 6,
-          "winrate": 0,
-          "tier": "PLATINUM",
-          "division": "I",
-          "lp": 10
         },
         {
           "id": "joueur-03",
@@ -148,16 +126,6 @@
           "tier": "PLATINUM",
           "division": "III",
           "lp": 28
-        },
-        {
-          "id": "joueur-08",
-          "lpDelta": 207,
-          "lpPending": false,
-          "games": 13,
-          "winrate": 84.6,
-          "tier": "DIAMOND",
-          "division": "IV",
-          "lp": 5
         },
         {
           "id": "joueur-09",
@@ -238,16 +206,6 @@
           "tier": "MASTER",
           "division": null,
           "lp": 57
-        },
-        {
-          "id": "joueur-17",
-          "lpDelta": 61,
-          "lpPending": false,
-          "games": 4,
-          "winrate": 75,
-          "tier": "EMERALD",
-          "division": "III",
-          "lp": 62
         }
       ]
     },
@@ -264,16 +222,6 @@
           "tier": "PLATINUM",
           "division": "IV",
           "lp": 20
-        },
-        {
-          "id": "joueur-02",
-          "lpDelta": 19,
-          "lpPending": false,
-          "games": 17,
-          "winrate": 47.1,
-          "tier": "EMERALD",
-          "division": "IV",
-          "lp": 19
         },
         {
           "id": "joueur-03",
@@ -324,16 +272,6 @@
           "tier": "GOLD",
           "division": "I",
           "lp": 77
-        },
-        {
-          "id": "joueur-08",
-          "lpDelta": 191,
-          "lpPending": false,
-          "games": 22,
-          "winrate": 68.2,
-          "tier": "EMERALD",
-          "division": "I",
-          "lp": 89
         },
         {
           "id": "joueur-09",
@@ -414,16 +352,6 @@
           "tier": "MASTER",
           "division": null,
           "lp": 150
-        },
-        {
-          "id": "joueur-17",
-          "lpDelta": 61,
-          "lpPending": false,
-          "games": 8,
-          "winrate": 62.5,
-          "tier": "EMERALD",
-          "division": "III",
-          "lp": 62
         }
       ]
     },
@@ -440,16 +368,6 @@
           "tier": "PLATINUM",
           "division": "IV",
           "lp": 20
-        },
-        {
-          "id": "joueur-02",
-          "lpDelta": 34,
-          "lpPending": false,
-          "games": 22,
-          "winrate": 50,
-          "tier": "EMERALD",
-          "division": "IV",
-          "lp": 34
         },
         {
           "id": "joueur-03",
@@ -500,16 +418,6 @@
           "tier": "GOLD",
           "division": "I",
           "lp": 92
-        },
-        {
-          "id": "joueur-08",
-          "lpDelta": 240,
-          "lpPending": false,
-          "games": 29,
-          "winrate": 65.5,
-          "tier": "DIAMOND",
-          "division": "IV",
-          "lp": 38
         },
         {
           "id": "joueur-09",
@@ -590,16 +498,6 @@
           "tier": "DIAMOND",
           "division": "I",
           "lp": 75
-        },
-        {
-          "id": "joueur-17",
-          "lpDelta": 41,
-          "lpPending": false,
-          "games": 9,
-          "winrate": 55.6,
-          "tier": "EMERALD",
-          "division": "III",
-          "lp": 42
         }
       ]
     },
@@ -616,16 +514,6 @@
           "tier": "PLATINUM",
           "division": "IV",
           "lp": 20
-        },
-        {
-          "id": "joueur-02",
-          "lpDelta": null,
-          "lpPending": true,
-          "games": 27,
-          "winrate": 48.1,
-          "tier": "EMERALD",
-          "division": "IV",
-          "lp": 34
         },
         {
           "id": "joueur-03",
@@ -676,16 +564,6 @@
           "tier": "GOLD",
           "division": "I",
           "lp": 24
-        },
-        {
-          "id": "joueur-08",
-          "lpDelta": 240,
-          "lpPending": false,
-          "games": 29,
-          "winrate": 65.5,
-          "tier": "DIAMOND",
-          "division": "IV",
-          "lp": 38
         },
         {
           "id": "joueur-09",
@@ -766,16 +644,6 @@
           "tier": "DIAMOND",
           "division": "I",
           "lp": 75
-        },
-        {
-          "id": "joueur-17",
-          "lpDelta": 41,
-          "lpPending": false,
-          "games": 9,
-          "winrate": 55.6,
-          "tier": "EMERALD",
-          "division": "III",
-          "lp": 42
         }
       ]
     },
@@ -792,16 +660,6 @@
           "tier": "PLATINUM",
           "division": "IV",
           "lp": 24
-        },
-        {
-          "id": "joueur-02",
-          "lpDelta": null,
-          "lpPending": true,
-          "games": 44,
-          "winrate": 50,
-          "tier": "EMERALD",
-          "division": "IV",
-          "lp": 34
         },
         {
           "id": "joueur-03",
@@ -852,16 +710,6 @@
           "tier": "PLATINUM",
           "division": "III",
           "lp": 1
-        },
-        {
-          "id": "joueur-08",
-          "lpDelta": 108,
-          "lpPending": false,
-          "games": 50,
-          "winrate": 56,
-          "tier": "EMERALD",
-          "division": "I",
-          "lp": 6
         },
         {
           "id": "joueur-09",
@@ -942,16 +790,6 @@
           "tier": "DIAMOND",
           "division": "I",
           "lp": 61
-        },
-        {
-          "id": "joueur-17",
-          "lpDelta": 41,
-          "lpPending": false,
-          "games": 9,
-          "winrate": 55.6,
-          "tier": "EMERALD",
-          "division": "III",
-          "lp": 42
         }
       ]
     }

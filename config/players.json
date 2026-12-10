@@ -39,39 +39,6 @@
       }
     },
     {
-      "id": "joueur-02",
-      "gameName": "elpoupone",
-      "tagLine": "8534",
-      "baseline": {
-        "tier": "EMERALD",
-        "division": "IV",
-        "lp": 0,
-        "checked": true,
-        "note": "Index OP.GG — à confirmer",
-        "sourceType": "previous"
-      },
-      "indexedReport": {
-        "tier": "PLATINUM",
-        "division": "I",
-        "lp": 50,
-        "indexedAge": "Il y a 2 semaines",
-        "sourceUrl": "https://op.gg/ro/lol/leaderboards/tier?region=euw&summoner=Mr+Mitcow-COW&tier=all&type=ladder",
-        "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
-      },
-      "opggUrl": "https://op.gg/fr/lol/summoners/euw/elpoupone-8534",
-      "verifiedSoloRank": {
-        "tier": "EMERALD",
-        "division": "IV",
-        "lp": 34,
-        "seasonWins": 55,
-        "seasonLosses": 60,
-        "source": "U.GG",
-        "url": "https://u.gg/lol/profile/euw1/elpoupone-8534/overview",
-        "throughMatchAt": "2026-11-15T17:08:52.000Z",
-        "observedAt": "2026-11-15T23:15:47.181711+00:00"
-      }
-    },
-    {
       "id": "joueur-03",
       "gameName": "ciron",
       "tagLine": "EUW",
@@ -237,40 +204,6 @@
         "url": "https://u.gg/lol/profile/euw1/sofino-euw/overview",
         "throughMatchAt": "2026-11-20T11:12:48.000Z",
         "observedAt": "2026-11-22T19:02:21.709044+00:00"
-      }
-    },
-    {
-      "id": "joueur-08",
-      "gameName": "youps",
-      "tagLine": "may",
-      "baseline": {
-        "tier": "EMERALD",
-        "division": "III",
-        "lp": 98,
-        "checked": true,
-        "note": "Référence corrigée le 03/11/2026 à la demande de l’organisateur : Émeraude III, 98 LP. Ancienne fiche (Émeraude II, 40 LP) périmée ; deux défaites SoloQ commencées le 31/10 à 21:59 et 22:41 Paris, avant le départ à 23:17. Aucune partie ultérieure dans l’historique public consulté. Référence reconstituée depuis OP.GG, et non relevé direct au départ.",
-        "sourceType": "reconstructed",
-        "sourceAt": "03/11/2026"
-      },
-      "indexedReport": {
-        "tier": "EMERALD",
-        "division": "IV",
-        "lp": 32,
-        "indexedAge": "Il y a 2 mois",
-        "sourceUrl": "https://op.gg/zh-cn/lol/summoners/euw/Youps-May",
-        "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
-      },
-      "opggUrl": "https://op.gg/fr/lol/summoners/euw/youps-may",
-      "verifiedSoloRank": {
-        "tier": "DIAMOND",
-        "division": "IV",
-        "lp": 8,
-        "seasonWins": 189,
-        "seasonLosses": 158,
-        "source": "U.GG",
-        "url": "https://u.gg/lol/profile/euw1/youps-may/overview",
-        "throughMatchAt": "2026-11-17T12:13:43.000Z",
-        "observedAt": "2026-11-17T13:30:16.800901+00:00"
       }
     },
     {
@@ -481,39 +414,6 @@
         "url": "https://op.gg/fr/lol/summoners/euw/Own%20by%20Fakir-EASY",
         "observedAt": "2026-11-13T01:18:13.310Z",
         "throughMatchAt": "2026-11-12T19:12:55.000Z"
-      }
-    },
-    {
-      "id": "joueur-17",
-      "gameName": "LamaOnSteroid",
-      "tagLine": "DOGO",
-      "baseline": {
-        "tier": "EMERALD",
-        "division": "III",
-        "lp": 1,
-        "checked": true,
-        "note": "Index OP.GG — veille, à confirmer",
-        "sourceType": "previous"
-      },
-      "indexedReport": {
-        "tier": "EMERALD",
-        "division": "III",
-        "lp": 1,
-        "indexedAge": "Hier",
-        "sourceUrl": "https://op.gg/ru/lol/leaderboards/tier?page=4761&region=euw&tier=all&type=ladder",
-        "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
-      },
-      "opggUrl": "https://op.gg/fr/lol/summoners/euw/LamaOnSteroid-DOGO",
-      "verifiedSoloRank": {
-        "tier": "EMERALD",
-        "division": "III",
-        "lp": 42,
-        "seasonWins": 127,
-        "seasonLosses": 116,
-        "source": "U.GG",
-        "url": "https://u.gg/lol/profile/euw1/lamaonsteroid-dogo/overview",
-        "throughMatchAt": "2026-11-15T15:45:42.000Z",
-        "observedAt": "2026-11-17T13:30:37.693556+00:00"
       }
     }
   ]

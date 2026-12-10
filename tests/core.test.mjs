@@ -7,9 +7,9 @@ test('Date de départ : 31 octobre 2026 23:17 Paris',()=>{
   assert.equal(BASE_START,'2026-10-31T22:17:00.000Z');
   assert.equal(START_SECONDS,1793485020);
 });
-test('Tous les 17 joueurs et leurs IDs sont présents',()=>{
-  assert.equal(config.players.length,17);
-  assert.equal(new Set(config.players.map(p=>p.id)).size,17);
+test('Tous les 14 joueurs et leurs IDs sont présents',()=>{
+  assert.equal(config.players.length,14);
+  assert.equal(new Set(config.players.map(p=>p.id)).size,14);
   assert.ok(config.players.find(p=>p.gameName==='0nil0'));
   assert.ok(config.players.find(p=>p.gameName==='Own by Fakir'));
 });

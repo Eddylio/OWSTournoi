@@ -30,18 +30,18 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-text">
           <h1 id="hero-title">La course<br /><span>au sommet.</span></h1>
-          <p>17 invocateurs. Une seule compétition. Chaque partie compte, chaque LP fait la différence.</p>
+          <p>14 invocateurs. Une seule compétition. Chaque partie compte, chaque LP fait la différence.</p>
           <div class="hero-actions"><a href="#classement" class="button-primary">Découvrir le classement <span aria-hidden="true">↗</span></a><span class="start-label"><span class="live-pulse"></span> Départ : 31 oct. 2026 · 23:17</span></div>
         </div>
         <figure class="ows-emblem"><img src="assets/ows-emblem.webp" width="1000" height="1000" alt="Emblème OWS : quatre oiseaux rubis, émeraude, améthyste et saphir réunis dans un cercle doré" fetchpriority="high" /><figcaption>UN TOURNOI. UNE PLACE AU SOMMET.</figcaption></figure>
       </section>
 
-      <section class="status-strip" aria-label="Statut de synchronisation"><span id="sync-indicator" class="sync-light pending"></span><span id="sync-status">En attente de la première collecte OP.GG</span><span class="strip-separator"></span><span id="sync-date">Données de référence : 31 oct. 2026</span><span class="strip-spacer"></span><span class="auto-mention">↻ OP.GG : vérification quotidienne, si accessible</span><span id="baseline-coverage" class="coverage-note" title="Provenance des LP de départ">17 / 17 références renseignées</span></section>
+      <section class="status-strip" aria-label="Statut de synchronisation"><span id="sync-indicator" class="sync-light pending"></span><span id="sync-status">En attente de la première collecte OP.GG</span><span class="strip-separator"></span><span id="sync-date">Données de référence : 31 oct. 2026</span><span class="strip-spacer"></span><span class="auto-mention">↻ OP.GG : vérification quotidienne, si accessible</span><span id="baseline-coverage" class="coverage-note" title="Provenance des LP de départ">14 / 14 références renseignées</span></section>
 
       <aside class="verify-warning" role="note"><span class="verify-symbol">!</span><div><strong>Relevés de départ — pas de données en direct.</strong><p>La collecte lit les pages publiques OP.GG au maximum une fois par jour sans clé Riot ni rafraîchissement forcé : l’accès peut être refusé ou les données obsolètes. Les 17 valeurs de départ sont conservées. Les victoires et défaites SoloQ publiées dans l’historique OP.GG sont cumulées depuis le 31 octobre à 23h17 (Paris), sans doublons. Un historique partiel ou indisponible est signalé dans le tableau. La date de la dernière collecte est visible, et les données incertaines ne sont jamais inventées.</p></div></aside>
 
       <section class="overview" aria-label="Statistiques du défi">
-        <article class="metric"><div class="metric-heading"><span>JOUEURS EN LICE</span><span class="metric-icon">♟</span></div><div class="metric-value" id="stat-players">17<span class="metric-mini">/ 17</span></div><div class="metric-note">Sur le serveur EUW</div></article>
+        <article class="metric"><div class="metric-heading"><span>JOUEURS EN LICE</span><span class="metric-icon">♟</span></div><div class="metric-value" id="stat-players">14<span class="metric-mini">/ 14</span></div><div class="metric-note">Sur le serveur EUW</div></article>
         <article class="metric"><div class="metric-heading"><span>PARTIES JOUÉES</span><span class="metric-icon">◎</span></div><div class="metric-value" id="stat-games">0</div><div class="metric-note">SoloQ retrouvées depuis le 31 octobre à 23h17</div></article>
         <article class="metric"><div class="metric-heading"><span>LP NETS CUMULÉS</span><span class="metric-icon">↗</span></div><div class="metric-value" id="stat-lps">0</div><div class="metric-note">Évolution de rang des joueurs</div></article>
         <article class="metric"><div class="metric-heading"><span>MEILLEUR WINRATE</span><span class="metric-icon">◈</span></div><div class="metric-value" id="stat-wr">—</div><div class="metric-note" id="stat-wr-note">En attente des premières parties</div></article>
@@ -55,7 +55,7 @@
         </div></section>
 
       <section class="leaderboard section-panel" id="classement">
-        <div class="section-intro"><div><div class="section-kicker">01 <span></span> LEADERBOARD</div><h2>Le classement<span>.</span></h2><p id="ranking-description">Classement initial par rang, puis par progression nette en LP après synchronisation.</p></div><span id="player-total" class="roster-count">17 INVOCATEURS</span></div>
+        <div class="section-intro"><div><div class="section-kicker">01 <span></span> LEADERBOARD</div><h2>Le classement<span>.</span></h2><p id="ranking-description">Classement initial par rang, puis par progression nette en LP après synchronisation.</p></div><span id="player-total" class="roster-count">14 INVOCATEURS</span></div>
         <div class="table-toolbar">
           <label class="search-field"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="player-search" type="search" placeholder="Rechercher un joueur..." aria-label="Rechercher un joueur" /></label>
           <div class="toolbar-right"><label class="select-wrap"><span>TRIER PAR</span><select id="sort-by" aria-label="Trier par"><option value="progression">Progression LP</option><option value="rank">Rang SoloQ</option><option value="games">Parties jouées</option><option value="winrate">Winrate</option></select></label><label class="select-wrap"><span>RANG</span><select id="filter-tier" aria-label="Filtrer par rang"><option value="all">Tous les rangs</option><option value="IRON">Fer</option><option value="BRONZE">Bronze</option><option value="SILVER">Argent</option><option value="GOLD">Or</option><option value="PLATINUM">Platine</option><option value="EMERALD">Émeraude</option><option value="DIAMOND">Diamant</option><option value="MASTER,GRANDMASTER,CHALLENGER">Master+</option></select></label></div>

@@ -48,7 +48,7 @@ for(const p of cfg.players){
     if(previous.rank)players.push({...viewOf(p,previous,'stale'),lastSuccessAt:previous.lastSuccessAt??null,trackerStartsAt:previous.trackerStartsAt??null});
     else players.push({...oldPlayers.get(p.id)??viewOf(p,null,'baseline'),status:'stale'});
   }
-  await delay(3500); // At most 17 profile page requests per scheduled run.
+  await delay(3500); // One profile page request per active player.
 }
 if(!successes){
   console.warn('Aucun profil OP.GG lisible : aucun état publié, anciennes données conservées.');
@@ -72,5 +72,5 @@ if(!successes){
     hist.snapshots.sort((a,b)=>a.week-b.week);
   }
   save(stateURL,state);save(latestURL,latest);save(historyURL,hist);
-  console.log(`${successes}/17 fiches OP.GG analysées ; ${failures} échec(s).`);
+  console.log(`${successes}/${cfg.players.length} fiches OP.GG analysées ; ${failures} échec(s).`);
 }
