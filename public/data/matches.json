@@ -8294,6 +8294,15 @@
     },
     {
       "playerId": "joueur-09",
+      "id": "ta1XN8oiMOJX-_gEhbfELzPdolwn6Bzuh-mXy-zR-qw=",
+      "playedAt": "2026-12-09T21:51:40.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Gwen",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-09",
       "id": "ta1XN8oiMOJzZnXJGK9r8Xb19xeKhIMEkneHOxnTKj8=",
       "playedAt": "2026-12-09T22:29:26.000Z",
       "queueId": 420,
