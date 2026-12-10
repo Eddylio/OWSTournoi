@@ -8302,6 +8302,15 @@
       "source": "opgg-structured-history"
     },
     {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOIqr5fiSyrBRcYCDVWK2F4j7Mu8l0S_6Mw=",
+      "playedAt": "2026-12-09T23:32:52.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Kennen",
+      "source": "opgg-structured-history"
+    },
+    {
       "playerId": "joueur-09",
       "id": "ta1XN8oiMOJ48BDXraKyL4Qc9Dh4fzQQrg2d1NDEdn4=",
       "playedAt": "2026-12-09T23:46:25.000Z",
