@@ -9283,12 +9283,39 @@
       "source": "opgg-structured-history"
     },
     {
+      "playerId": "joueur-06",
+      "id": "ta1XN8oiMOJ8pjlwk05Xn5ue8ZsCCLdfP7lYFfa-rSg=",
+      "playedAt": "2026-12-15T22:31:49.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Malphite",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOLfznOKODTTL-1ymVv8BNYbvxcXdBrCOGc=",
+      "playedAt": "2026-12-15T22:37:31.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Lux",
+      "source": "opgg-structured-history"
+    },
+    {
       "playerId": "joueur-13",
       "id": "ta1XN8oiMOIzuniIwMuSF9utaud2soGJMG9ze1QhPOk=",
       "playedAt": "2026-12-15T22:43:21.000Z",
       "queueId": 420,
       "result": "V",
       "champion": "RekSai",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOI-ed5CDFamxySlDIACNIwVdkqcFLZgDY8=",
+      "playedAt": "2026-12-15T23:54:29.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Amumu",
       "source": "opgg-structured-history"
     }
   ]
