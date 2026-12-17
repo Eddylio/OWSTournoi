@@ -9311,11 +9311,47 @@
     },
     {
       "playerId": "joueur-15",
+      "id": "ta1XN8oiMOJVZ_fgh6TQ4Q5jlcDrYNmt2MuZE1kY5O8=",
+      "playedAt": "2026-12-15T23:07:17.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Seraphine",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-06",
+      "id": "ta1XN8oiMOLX5Qpm_3_al4MTrmMrk8KwDuB1T4XPBUM=",
+      "playedAt": "2026-12-15T23:12:29.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Malphite",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
       "id": "ta1XN8oiMOI-ed5CDFamxySlDIACNIwVdkqcFLZgDY8=",
       "playedAt": "2026-12-15T23:54:29.000Z",
       "queueId": 420,
       "result": "D",
       "champion": "Amumu",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOL5TX3_PWDZl_ybZjbcRk03ig3QH6FyNNw=",
+      "playedAt": "2026-12-16T22:36:54.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOIfFH0F-MHkZKdXy7rqxesfs4a9QpLUJxo=",
+      "playedAt": "2026-12-16T23:59:11.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Zyra",
       "source": "opgg-structured-history"
     }
   ]
