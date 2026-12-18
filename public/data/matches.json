@@ -9347,11 +9347,137 @@
     },
     {
       "playerId": "joueur-15",
+      "id": "ta1XN8oiMOL7-rAiCAW_xyzICeT5ChApbE7oIND4Q9s=",
+      "playedAt": "2026-12-16T23:15:36.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
       "id": "ta1XN8oiMOIfFH0F-MHkZKdXy7rqxesfs4a9QpLUJxo=",
       "playedAt": "2026-12-16T23:59:11.000Z",
       "queueId": 420,
       "result": "V",
       "champion": "Zyra",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-03",
+      "id": "ta1XN8oiMOK4qCgmdUnFQ01nPox-9iCaTmFzGPLLwP8=",
+      "playedAt": "2026-12-17T18:01:21.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Yunara",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-06",
+      "id": "ta1XN8oiMOJ4sm_fQga1Rrp1MCAkFnQ7GRgdctszlfk=",
+      "playedAt": "2026-12-17T18:30:41.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Jayce",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-06",
+      "id": "ta1XN8oiMOKqzEyKIqfcEKmwW4IWlqdapZE46m1xXFk=",
+      "playedAt": "2026-12-17T19:11:37.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Jayce",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-13",
+      "id": "ta1XN8oiMOLFeZKVid5TwXgiOv4okvtjUKIiYfEGxd4=",
+      "playedAt": "2026-12-17T19:39:37.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "RekSai",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOJAgs7c_3f41lWzhX4Vx6s4kBAcc_S_7Q8=",
+      "playedAt": "2026-12-17T20:10:54.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Caitlyn",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-13",
+      "id": "ta1XN8oiMOJbTRG6ioh9uEdm4XErj_uj877hVoTiGO8=",
+      "playedAt": "2026-12-17T20:35:17.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "RekSai",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOL5Qw7sDbyDs-UGJt9R5KDUOqW_ZN_0A1w=",
+      "playedAt": "2026-12-17T20:41:46.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Taric",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOKdscB9W76Dn96miXQhSbbk0-Kq_PWVLAQ=",
+      "playedAt": "2026-12-17T21:20:52.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Morgana",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-13",
+      "id": "ta1XN8oiMOK_T2640CvSzSicoH5IVZTls2JJIiwhJZ0=",
+      "playedAt": "2026-12-17T21:28:53.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Gwen",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOKD6ycTlJdsV6zKrm7LwKErYIdQHGNWtrU=",
+      "playedAt": "2026-12-17T21:53:10.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Leona",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-13",
+      "id": "ta1XN8oiMOL8ut9zyuKeUQAI1o2ADrm8cs5AF4RUfxk=",
+      "playedAt": "2026-12-17T21:57:08.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "RekSai",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOLbYBHlsAyYNMTlgcIJXolCHMOK4YE8ORo=",
+      "playedAt": "2026-12-17T22:50:22.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOIv1qKMqD0dqAPiZZc5B0yGZgJCRWGpMxM=",
+      "playedAt": "2026-12-17T23:34:37.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Lux",
       "source": "opgg-structured-history"
     }
   ]
