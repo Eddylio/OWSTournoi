@@ -938,6 +938,152 @@
           "lp": 61
         }
       ]
+    },
+    {
+      "week": 7,
+      "capturedAt": "2026-12-20T10:50:45.555Z",
+      "players": [
+        {
+          "id": "joueur-01",
+          "lpDelta": -109,
+          "lpPending": false,
+          "games": 27,
+          "winrate": 40.7,
+          "tier": "PLATINUM",
+          "division": "IV",
+          "lp": 0
+        },
+        {
+          "id": "joueur-03",
+          "lpDelta": null,
+          "lpPending": true,
+          "games": 142,
+          "winrate": 55.6,
+          "tier": "DIAMOND",
+          "division": "III",
+          "lp": 64
+        },
+        {
+          "id": "joueur-04",
+          "lpDelta": 290,
+          "lpPending": false,
+          "games": 104,
+          "winrate": 56.7,
+          "tier": "DIAMOND",
+          "division": "IV",
+          "lp": 1
+        },
+        {
+          "id": "joueur-05",
+          "lpDelta": null,
+          "lpPending": true,
+          "games": 104,
+          "winrate": 49,
+          "tier": "DIAMOND",
+          "division": "III",
+          "lp": 29
+        },
+        {
+          "id": "joueur-06",
+          "lpDelta": null,
+          "lpPending": true,
+          "games": 94,
+          "winrate": 50,
+          "tier": "PLATINUM",
+          "division": "IV",
+          "lp": 33
+        },
+        {
+          "id": "joueur-07",
+          "lpDelta": 105,
+          "lpPending": false,
+          "games": 63,
+          "winrate": 54,
+          "tier": "PLATINUM",
+          "division": "III",
+          "lp": 24
+        },
+        {
+          "id": "joueur-09",
+          "lpDelta": 97,
+          "lpPending": false,
+          "games": 145,
+          "winrate": 53.1,
+          "tier": "EMERALD",
+          "division": "II",
+          "lp": 5
+        },
+        {
+          "id": "joueur-10",
+          "lpDelta": 0,
+          "lpPending": false,
+          "games": 0,
+          "winrate": null,
+          "tier": "SILVER",
+          "division": "IV",
+          "lp": 7
+        },
+        {
+          "id": "joueur-11",
+          "lpDelta": null,
+          "lpPending": true,
+          "games": 116,
+          "winrate": 50,
+          "tier": "PLATINUM",
+          "division": "I",
+          "lp": 1
+        },
+        {
+          "id": "joueur-12",
+          "lpDelta": 0,
+          "lpPending": false,
+          "games": 0,
+          "winrate": null,
+          "tier": "GOLD",
+          "division": "III",
+          "lp": 14
+        },
+        {
+          "id": "joueur-13",
+          "lpDelta": null,
+          "lpPending": true,
+          "games": 96,
+          "winrate": 61.5,
+          "tier": "MASTER",
+          "division": null,
+          "lp": 285
+        },
+        {
+          "id": "joueur-14",
+          "lpDelta": -50,
+          "lpPending": false,
+          "games": 22,
+          "winrate": 40.9,
+          "tier": "DIAMOND",
+          "division": "III",
+          "lp": 24
+        },
+        {
+          "id": "joueur-15",
+          "lpDelta": null,
+          "lpPending": true,
+          "games": 167,
+          "winrate": 49.1,
+          "tier": "GOLD",
+          "division": "II",
+          "lp": 76
+        },
+        {
+          "id": "joueur-16",
+          "lpDelta": -134,
+          "lpPending": false,
+          "games": 10,
+          "winrate": 40,
+          "tier": "DIAMOND",
+          "division": "I",
+          "lp": 20
+        }
+      ]
     }
   ]
 }
