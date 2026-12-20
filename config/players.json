@@ -331,7 +331,18 @@
         "sourceUrl": "https://op.gg/lol/leaderboards/tier?region=euw&summoner=Rio404-EUW&tier=all&type=ladder",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "opggUrl": "https://op.gg/fr/lol/summoners/euw/BB%20F4LO-EUW"
+      "opggUrl": "https://op.gg/fr/lol/summoners/euw/BB%20F4LO-EUW",
+      "verifiedSoloRank": {
+        "tier": "MASTER",
+        "division": null,
+        "lp": 315,
+        "seasonWins": 98,
+        "seasonLosses": 67,
+        "throughMatchAt": "2026-12-19T00:15:49.000Z",
+        "observedAt": "2026-12-20T15:03:25.137Z",
+        "source": "LadderEye / LeagueOfGraphs",
+        "url": "https://laddereye.com/player/EUW1/BB%20F4LO-EUW/lp"
+      }
     },
     {
       "id": "joueur-14",
