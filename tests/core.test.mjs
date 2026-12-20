@@ -31,7 +31,9 @@ test('Départ à zéro et None, LP de départ inconnu',()=>{
   assert.equal(b.players.find(p=>p.gameName==='0nil0').lp,3);
   assert.equal(b.players.find(p=>p.gameName==='ShadowPhen').lp,24);
   assert.equal(b.players.find(p=>p.gameName==='ShadowPhen').division,'IV');
-  assert.equal(b.players.find(p=>p.gameName==='TheBerserker226').lp,7);
+  assert.equal(b.players.find(p=>p.id==='joueur-10').lp,7);
+  assert.equal(b.players.find(p=>p.id==='joueur-10').gameName,'HECΛDØTH');
+  assert.equal(b.players.find(p=>p.id==='joueur-10').tagLine,'BSKR');
 });
 test('Victoires, défaites, winrate et LP nets calculés',()=>{
   const p={id:'test-player',gameName:'Test',tagLine:'EUW',baseline:{tier:'PLATINUM',division:'III',lp:64}};
