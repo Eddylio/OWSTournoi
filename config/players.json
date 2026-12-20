@@ -241,8 +241,8 @@
     },
     {
       "id": "joueur-10",
-      "gameName": "TheBerserker226",
-      "tagLine": "EUW",
+      "gameName": "HECΛDØTH",
+      "tagLine": "BSKR",
       "baseline": {
         "tier": "SILVER",
         "division": "IV",
@@ -253,7 +253,7 @@
         "sourceType": "user",
         "sourceAt": "31/10/2026"
       },
-      "opggUrl": "https://op.gg/fr/lol/summoners/euw/TheBerserker226-EUW"
+      "opggUrl": "https://op.gg/fr/lol/summoners/euw/HEC%CE%9BD%C3%98TH-BSKR"
     },
     {
       "id": "joueur-11",
@@ -313,8 +313,8 @@
     },
     {
       "id": "joueur-13",
-      "gameName": "bb f4lo",
-      "tagLine": "euw",
+      "gameName": "BB F4LO",
+      "tagLine": "EUW",
       "baseline": {
         "tier": "DIAMOND",
         "division": "III",
@@ -331,7 +331,7 @@
         "sourceUrl": "https://op.gg/lol/leaderboards/tier?region=euw&summoner=Rio404-EUW&tier=all&type=ladder",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "opggUrl": "https://op.gg/fr/lol/summoners/euw/bb%20f4lo-euw"
+      "opggUrl": "https://op.gg/fr/lol/summoners/euw/BB%20F4LO-EUW"
     },
     {
       "id": "joueur-14",
