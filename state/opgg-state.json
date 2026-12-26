@@ -15,7 +15,7 @@
         "seasonWins": 188,
         "seasonLosses": 189
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOJAURNu5_LWK_zVkdeUlfM-V2_yEhO3f1Q=": {
           "id": "ta1XN8oiMOJAURNu5_LWK_zVkdeUlfM-V2_yEhO3f1Q=",
@@ -390,7 +390,7 @@
       ],
       "matchHistoryComplete": true,
       "matchHistoryStatus": "covered",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
       "sourceUpdatedAt": "2026-12-20T23:59:34+09:00",
       "latestMatchAt": "2026-12-13T02:53:15.000Z",
       "topChampions": [
@@ -1167,10 +1167,10 @@
       "lastSeasonWins": 268,
       "lastSeasonLosses": 255,
       "trackedWins": 83,
-      "trackedLosses": 70,
+      "trackedLosses": 71,
       "trackerStartsAt": "2026-10-31T22:17:00.000Z",
       "wins": 83,
-      "losses": 70,
+      "losses": 71,
       "rank": {
         "tier": "DIAMOND",
         "division": "III",
@@ -1178,7 +1178,7 @@
         "seasonWins": 350,
         "seasonLosses": 326
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOK2CGiHvrPRxEv7yzRF7hmFakDQ2qRmzQA=": {
           "id": "ta1XN8oiMOK2CGiHvrPRxEv7yzRF7hmFakDQ2qRmzQA=",
@@ -2397,6 +2397,13 @@
           "queue": "SOLORANKED",
           "result": "WIN",
           "champion": "Samira"
+        },
+        "ta1XN8oiMOKJrUc9ecQR8wr9AO_y62x9xvxVH7GLEiQ=": {
+          "id": "ta1XN8oiMOKJrUc9ecQR8wr9AO_y62x9xvxVH7GLEiQ=",
+          "startAt": "2026-12-24T12:12:16.000Z",
+          "queue": "SOLORANKED",
+          "result": "LOSE",
+          "champion": "Lucian"
         }
       },
       "matchCoverageWindows": [
@@ -2414,14 +2421,14 @@
         ],
         [
           1796495174000,
-          1798106589000
+          1798114336000
         ]
       ],
       "matchHistoryComplete": false,
       "matchHistoryStatus": "partial",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
-      "sourceUpdatedAt": "2026-12-24T21:28:47+09:00",
-      "latestMatchAt": "2026-12-24T10:03:09.000Z",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
+      "sourceUpdatedAt": "2026-12-25T21:14:11+09:00",
+      "latestMatchAt": "2026-12-24T12:12:16.000Z",
       "topChampions": [
         {
           "id": "Yunara",
@@ -2448,11 +2455,6 @@
       "recentForm": [
         {
           "result": "V",
-          "startAt": "2026-12-24T07:39:49.000Z",
-          "champion": "Corki"
-        },
-        {
-          "result": "V",
           "startAt": "2026-12-24T08:19:45.000Z",
           "champion": "Yunara"
         },
@@ -2470,6 +2472,11 @@
           "result": "D",
           "startAt": "2026-12-24T10:03:09.000Z",
           "champion": "Yunara"
+        },
+        {
+          "result": "D",
+          "startAt": "2026-12-24T12:12:16.000Z",
+          "champion": "Lucian"
         }
       ],
       "rankChartAt": null
@@ -2489,7 +2496,7 @@
         "seasonWins": 316,
         "seasonLosses": 292
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOIJYLyiAVscqyR6KPnwAoornzH6dRnZaIA=": {
           "id": "ta1XN8oiMOIJYLyiAVscqyR6KPnwAoornzH6dRnZaIA=",
@@ -3614,7 +3621,7 @@
       ],
       "matchHistoryComplete": false,
       "matchHistoryStatus": "partial",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
       "sourceUpdatedAt": "2026-12-20T23:59:43+09:00",
       "latestMatchAt": "2026-12-12T16:50:37.000Z",
       "topChampions": [
@@ -3672,11 +3679,11 @@
     "joueur-05": {
       "lastSeasonWins": 257,
       "lastSeasonLosses": 245,
-      "trackedWins": 59,
-      "trackedLosses": 65,
+      "trackedWins": 61,
+      "trackedLosses": 67,
       "trackerStartsAt": "2026-10-31T22:17:00.000Z",
-      "wins": 59,
-      "losses": 65,
+      "wins": 61,
+      "losses": 67,
       "rank": {
         "tier": "EMERALD",
         "division": "I",
@@ -3684,7 +3691,7 @@
         "seasonWins": 310,
         "seasonLosses": 305
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOIcVjw-gZp1aw9NHgV8YWtFsfUhJ3U126w=": {
           "id": "ta1XN8oiMOIcVjw-gZp1aw9NHgV8YWtFsfUhJ3U126w=",
@@ -4973,6 +4980,34 @@
           "queue": "SOLORANKED",
           "result": "LOSE",
           "champion": "TahmKench"
+        },
+        "ta1XN8oiMOKsFMZsXtBDOwLHGENWVeU_A4mKam1j358=": {
+          "id": "ta1XN8oiMOKsFMZsXtBDOwLHGENWVeU_A4mKam1j358=",
+          "startAt": "2026-12-26T01:12:22.000Z",
+          "queue": "SOLORANKED",
+          "result": "LOSE",
+          "champion": "Smolder"
+        },
+        "ta1XN8oiMOJfIrqejFEpFPttyxUF6-T-f9IgQ8Ul4eY=": {
+          "id": "ta1XN8oiMOJfIrqejFEpFPttyxUF6-T-f9IgQ8Ul4eY=",
+          "startAt": "2026-12-26T00:32:01.000Z",
+          "queue": "SOLORANKED",
+          "result": "WIN",
+          "champion": "Smolder"
+        },
+        "ta1XN8oiMOJ0d3rMzH5O2MS7pfa5WN0zxxrtXVNXvb0=": {
+          "id": "ta1XN8oiMOJ0d3rMzH5O2MS7pfa5WN0zxxrtXVNXvb0=",
+          "startAt": "2026-12-26T00:06:57.000Z",
+          "queue": "SOLORANKED",
+          "result": "WIN",
+          "champion": "Vayne"
+        },
+        "ta1XN8oiMOIlow6fMrSQNBc6ABVpaelNAc7z_qB8NbA=": {
+          "id": "ta1XN8oiMOIlow6fMrSQNBc6ABVpaelNAc7z_qB8NbA=",
+          "startAt": "2026-12-25T23:25:48.000Z",
+          "queue": "SOLORANKED",
+          "result": "LOSE",
+          "champion": "Sivir"
         }
       },
       "matchCoverageWindows": [
@@ -4990,28 +5025,28 @@
         ],
         [
           1797694920000,
-          1798112268000
+          1798247542000
         ]
       ],
       "matchHistoryComplete": false,
       "matchHistoryStatus": "partial",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
       "sourceUpdatedAt": "2026-12-21T00:00:43+09:00",
-      "latestMatchAt": "2026-12-24T11:37:48.000Z",
+      "latestMatchAt": "2026-12-26T01:12:22.000Z",
       "topChampions": [
         {
           "id": "Smolder",
           "name": "Smolder",
           "icon": "https://ddragon.leagueoflegends.com/cdn/16.21.1/img/champion/Smolder.png",
-          "games": 26,
-          "lastPlayedAt": "2026-12-24T10:56:35.000Z"
+          "games": 28,
+          "lastPlayedAt": "2026-12-26T01:12:22.000Z"
         },
         {
           "id": "Vayne",
           "name": "Vayne",
           "icon": "https://ddragon.leagueoflegends.com/cdn/16.21.1/img/champion/Vayne.png",
-          "games": 12,
-          "lastPlayedAt": "2026-12-22T17:01:22.000Z"
+          "games": 13,
+          "lastPlayedAt": "2026-12-26T00:06:57.000Z"
         },
         {
           "id": "Ambessa",
@@ -5023,29 +5058,29 @@
       ],
       "recentForm": [
         {
-          "result": "D",
-          "startAt": "2026-12-23T21:39:01.000Z",
-          "champion": "Smolder"
-        },
-        {
-          "result": "D",
-          "startAt": "2026-12-23T22:18:18.000Z",
-          "champion": "TahmKench"
-        },
-        {
-          "result": "D",
-          "startAt": "2026-12-23T22:37:46.000Z",
-          "champion": "Kaisa"
-        },
-        {
-          "result": "D",
-          "startAt": "2026-12-24T10:56:35.000Z",
-          "champion": "Smolder"
-        },
-        {
           "result": "V",
           "startAt": "2026-12-24T11:37:48.000Z",
           "champion": "Caitlyn"
+        },
+        {
+          "result": "D",
+          "startAt": "2026-12-25T23:25:48.000Z",
+          "champion": "Sivir"
+        },
+        {
+          "result": "V",
+          "startAt": "2026-12-26T00:06:57.000Z",
+          "champion": "Vayne"
+        },
+        {
+          "result": "V",
+          "startAt": "2026-12-26T00:32:01.000Z",
+          "champion": "Smolder"
+        },
+        {
+          "result": "D",
+          "startAt": "2026-12-26T01:12:22.000Z",
+          "champion": "Smolder"
         }
       ],
       "rankChartAt": "2026-12-21T00:00:43+09:00"
@@ -5065,7 +5100,7 @@
         "seasonWins": 456,
         "seasonLosses": 468
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOJruzSUL9AwXmxmCHiYCGYcMrp2FrZiOjI=": {
           "id": "ta1XN8oiMOJruzSUL9AwXmxmCHiYCGYcMrp2FrZiOjI=",
@@ -5909,7 +5944,7 @@
       ],
       "matchHistoryComplete": true,
       "matchHistoryStatus": "covered",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
       "sourceUpdatedAt": "2026-12-21T21:59:35+09:00",
       "latestMatchAt": "2026-12-20T16:17:42.000Z",
       "topChampions": [
@@ -5979,7 +6014,7 @@
         "seasonWins": 183,
         "seasonLosses": 179
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOIq5kMYHeBxf1Fp4d6TYnN8EigKuD4iUMM=": {
           "id": "ta1XN8oiMOIq5kMYHeBxf1Fp4d6TYnN8EigKuD4iUMM=",
@@ -6967,19 +7002,47 @@
           "queue": "NORMAL",
           "result": "WIN",
           "champion": "Rakan"
+        },
+        "ta1XN8oiMOIY3WfkF_uTqF5FsVhK85Nr6t6LqOYrssE=": {
+          "id": "ta1XN8oiMOIY3WfkF_uTqF5FsVhK85Nr6t6LqOYrssE=",
+          "startAt": "2026-12-25T19:26:17.000Z",
+          "queue": "NORMAL",
+          "result": "LOSE",
+          "champion": "Rakan"
+        },
+        "ta1XN8oiMOIszg_aq6Icc6Lb814K0-1v-f4mKlLUmlw=": {
+          "id": "ta1XN8oiMOIszg_aq6Icc6Lb814K0-1v-f4mKlLUmlw=",
+          "startAt": "2026-12-25T18:42:59.000Z",
+          "queue": "NORMAL",
+          "result": "WIN",
+          "champion": "Rakan"
+        },
+        "ta1XN8oiMOJIyZBhGV1uT1AQw9DWc3bsauAAc91Pe6c=": {
+          "id": "ta1XN8oiMOJIyZBhGV1uT1AQw9DWc3bsauAAc91Pe6c=",
+          "startAt": "2026-12-25T17:57:25.000Z",
+          "queue": "NORMAL",
+          "result": "LOSE",
+          "champion": "Rakan"
+        },
+        "ta1XN8oiMOKcrVJi1hqRul0GxFgZj5Krr0M-RB874ms=": {
+          "id": "ta1XN8oiMOKcrVJi1hqRul0GxFgZj5Krr0M-RB874ms=",
+          "startAt": "2026-12-25T17:01:05.000Z",
+          "queue": "NORMAL",
+          "result": "WIN",
+          "champion": "Yasuo"
         }
       },
       "matchCoverageWindows": [
         [
           1793291943000,
-          1797889318000
+          1798226777000
         ]
       ],
       "matchHistoryComplete": true,
       "matchHistoryStatus": "covered",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
       "sourceUpdatedAt": "2026-12-20T23:59:52+09:00",
-      "latestMatchAt": "2026-12-21T21:41:58.000Z",
+      "latestMatchAt": "2026-12-25T19:26:17.000Z",
       "topChampions": [
         {
           "id": "Yasuo",
@@ -8312,7 +8375,7 @@
         "seasonWins": 447,
         "seasonLosses": 432
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOIexW4gJf_w_o0EDCb0phl-sFpi-4Bc9DY=": {
           "id": "ta1XN8oiMOIexW4gJf_w_o0EDCb0phl-sFpi-4Bc9DY=",
@@ -9575,7 +9638,7 @@
       ],
       "matchHistoryComplete": false,
       "matchHistoryStatus": "partial",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
       "sourceUpdatedAt": "2026-12-20T23:59:54+09:00",
       "latestMatchAt": "2026-12-10T23:25:05.000Z",
       "topChampions": [
@@ -9645,7 +9708,7 @@
         "seasonWins": 13,
         "seasonLosses": 7
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOKeXEYoSNmOiGB5N7Zo8eBQGbOxceTUUWA=": {
           "id": "ta1XN8oiMOKeXEYoSNmOiGB5N7Zo8eBQGbOxceTUUWA=",
@@ -9754,7 +9817,7 @@
       ],
       "matchHistoryComplete": true,
       "matchHistoryStatus": "covered",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
       "sourceUpdatedAt": "2026-12-20T23:58:30+09:00",
       "latestMatchAt": "2026-12-12T14:04:21.000Z",
       "topChampions": [],
@@ -9764,11 +9827,11 @@
     "joueur-11": {
       "lastSeasonWins": 58,
       "lastSeasonLosses": 61,
-      "trackedWins": 63,
-      "trackedLosses": 64,
+      "trackedWins": 64,
+      "trackedLosses": 67,
       "trackerStartsAt": "2026-10-31T22:17:00.000Z",
-      "wins": 63,
-      "losses": 64,
+      "wins": 64,
+      "losses": 67,
       "rank": {
         "tier": "PLATINUM",
         "division": "II",
@@ -9776,7 +9839,7 @@
         "seasonWins": 119,
         "seasonLosses": 123
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOKU_Ghm6W3Zpn5EHIrCKPs4BJFsNws-dd4=": {
           "id": "ta1XN8oiMOKU_Ghm6W3Zpn5EHIrCKPs4BJFsNws-dd4=",
@@ -10778,33 +10841,61 @@
           "queue": "SOLORANKED",
           "result": "WIN",
           "champion": "Caitlyn"
+        },
+        "ta1XN8oiMOIPR4GuojiB5zKUfhXvlB71RC02EKnuuEM=": {
+          "id": "ta1XN8oiMOIPR4GuojiB5zKUfhXvlB71RC02EKnuuEM=",
+          "startAt": "2026-12-25T17:57:05.000Z",
+          "queue": "SOLORANKED",
+          "result": "LOSE",
+          "champion": "Caitlyn"
+        },
+        "ta1XN8oiMOLpD4rwryI1b9nRxKj7E4xjdHG5lPBhbfw=": {
+          "id": "ta1XN8oiMOLpD4rwryI1b9nRxKj7E4xjdHG5lPBhbfw=",
+          "startAt": "2026-12-25T12:42:25.000Z",
+          "queue": "SOLORANKED",
+          "result": "LOSE",
+          "champion": "Caitlyn"
+        },
+        "ta1XN8oiMOLMlVoBgYmCzERkDjA3ncgWQKwop3jljmA=": {
+          "id": "ta1XN8oiMOLMlVoBgYmCzERkDjA3ncgWQKwop3jljmA=",
+          "startAt": "2026-12-25T11:59:29.000Z",
+          "queue": "SOLORANKED",
+          "result": "WIN",
+          "champion": "Jhin"
+        },
+        "ta1XN8oiMOKTz9znfLY7PkX507TAa3GDm-ivJ-Xa_DI=": {
+          "id": "ta1XN8oiMOKTz9znfLY7PkX507TAa3GDm-ivJ-Xa_DI=",
+          "startAt": "2026-12-25T11:23:44.000Z",
+          "queue": "SOLORANKED",
+          "result": "LOSE",
+          "champion": "MissFortune"
         }
       },
       "matchCoverageWindows": [
         [
           1793453943000,
-          1798132819000
+          1798221425000
         ]
       ],
       "matchHistoryComplete": true,
       "matchHistoryStatus": "covered",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
-      "sourceUpdatedAt": "2026-12-21T21:59:52+09:00",
-      "latestMatchAt": "2026-12-24T17:20:19.000Z",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
+      "sourceUpdatedAt": "2026-12-25T21:14:42+09:00",
+      "latestMatchAt": "2026-12-25T17:57:05.000Z",
       "topChampions": [
         {
           "id": "MissFortune",
           "name": "Miss Fortune",
           "icon": "https://ddragon.leagueoflegends.com/cdn/16.21.1/img/champion/MissFortune.png",
-          "games": 45,
-          "lastPlayedAt": "2026-12-20T21:49:26.000Z"
+          "games": 46,
+          "lastPlayedAt": "2026-12-25T11:23:44.000Z"
         },
         {
           "id": "Caitlyn",
           "name": "Caitlyn",
           "icon": "https://ddragon.leagueoflegends.com/cdn/16.21.1/img/champion/Caitlyn.png",
-          "games": 27,
-          "lastPlayedAt": "2026-12-24T16:35:58.000Z"
+          "games": 29,
+          "lastPlayedAt": "2026-12-25T17:57:05.000Z"
         },
         {
           "id": "Yunara",
@@ -10817,28 +10908,28 @@
       "recentForm": [
         {
           "result": "V",
-          "startAt": "2026-12-20T19:30:10.000Z",
+          "startAt": "2026-12-24T17:20:19.000Z",
           "champion": "Yunara"
         },
         {
-          "result": "V",
-          "startAt": "2026-12-20T21:11:26.000Z",
-          "champion": "Caitlyn"
-        },
-        {
           "result": "D",
-          "startAt": "2026-12-20T21:49:26.000Z",
+          "startAt": "2026-12-25T11:23:44.000Z",
           "champion": "MissFortune"
         },
         {
+          "result": "V",
+          "startAt": "2026-12-25T11:59:29.000Z",
+          "champion": "Jhin"
+        },
+        {
           "result": "D",
-          "startAt": "2026-12-24T16:35:58.000Z",
+          "startAt": "2026-12-25T12:42:25.000Z",
           "champion": "Caitlyn"
         },
         {
-          "result": "V",
-          "startAt": "2026-12-24T17:20:19.000Z",
-          "champion": "Yunara"
+          "result": "D",
+          "startAt": "2026-12-25T17:57:05.000Z",
+          "champion": "Caitlyn"
         }
       ],
       "rankChartAt": "2026-12-20T23:39:06+09:00"
@@ -10858,7 +10949,7 @@
         "seasonWins": 57,
         "seasonLosses": 47
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOIzNu5Jay53YBriiiOSq5RBOHh-i3Qvb6w=": {
           "id": "ta1XN8oiMOIzNu5Jay53YBriiiOSq5RBOHh-i3Qvb6w=",
@@ -10989,7 +11080,7 @@
         "seasonWins": 100,
         "seasonLosses": 70
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOLXea6ZOgtip78LY37FM9e8WsjOzyzfVTI=": {
           "id": "ta1XN8oiMOLXea6ZOgtip78LY37FM9e8WsjOzyzfVTI=",
@@ -12481,6 +12572,27 @@
           "queue": "NORMAL",
           "result": "WIN",
           "champion": "Gwen"
+        },
+        "ta1XN8oiMOJSZG23VHryfLip90DddLQtI4KDd-C_geM=": {
+          "id": "ta1XN8oiMOJSZG23VHryfLip90DddLQtI4KDd-C_geM=",
+          "startAt": "2026-12-26T00:33:55.000Z",
+          "queue": "NORMAL",
+          "result": "WIN",
+          "champion": "Belveth"
+        },
+        "ta1XN8oiMOKdVQxZYr_4n6b1qYhpvyyssf2fnnBzJ7Q=": {
+          "id": "ta1XN8oiMOKdVQxZYr_4n6b1qYhpvyyssf2fnnBzJ7Q=",
+          "startAt": "2026-12-25T20:25:59.000Z",
+          "queue": "NORMAL",
+          "result": "LOSE",
+          "champion": "Trundle"
+        },
+        "ta1XN8oiMOL7HWT6CxoPgmEEGuauurEsGHwyxU0XcNw=": {
+          "id": "ta1XN8oiMOL7HWT6CxoPgmEEGuauurEsGHwyxU0XcNw=",
+          "startAt": "2026-12-25T19:47:45.000Z",
+          "queue": "NORMAL",
+          "result": "WIN",
+          "champion": "Gwen"
         }
       },
       "matchCoverageWindows": [
@@ -12494,14 +12606,14 @@
         ],
         [
           1796577613000,
-          1798073071000
+          1798245235000
         ]
       ],
       "matchHistoryComplete": false,
       "matchHistoryStatus": "partial",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
-      "sourceUpdatedAt": "2026-12-24T10:26:02+09:00",
-      "latestMatchAt": "2026-12-24T00:44:31.000Z",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
+      "sourceUpdatedAt": "2026-12-26T11:06:44+09:00",
+      "latestMatchAt": "2026-12-26T00:33:55.000Z",
       "topChampions": [
         {
           "id": "RekSai",
@@ -12569,7 +12681,7 @@
         "seasonWins": 228,
         "seasonLosses": 222
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOI60SZ2zsv-PhDgWitrQA9vHQzB602p58Q=": {
           "id": "ta1XN8oiMOI60SZ2zsv-PhDgWitrQA9vHQzB602p58Q=",
@@ -13368,8 +13480,8 @@
       ],
       "matchHistoryComplete": false,
       "matchHistoryStatus": "partial",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
-      "sourceUpdatedAt": "2026-12-25T03:34:00+09:00",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
+      "sourceUpdatedAt": "2026-12-25T21:14:55+09:00",
       "latestMatchAt": "2026-12-24T17:10:44.000Z",
       "topChampions": [
         {
@@ -13426,11 +13538,11 @@
     "joueur-15": {
       "lastSeasonWins": 342,
       "lastSeasonLosses": 341,
-      "trackedWins": 91,
-      "trackedLosses": 94,
+      "trackedWins": 95,
+      "trackedLosses": 95,
       "trackerStartsAt": "2026-10-31T22:17:00.000Z",
-      "wins": 91,
-      "losses": 94,
+      "wins": 95,
+      "losses": 95,
       "rank": {
         "tier": "GOLD",
         "division": "III",
@@ -13438,7 +13550,7 @@
         "seasonWins": 427,
         "seasonLosses": 430
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOJ6dZP9lPvphAmrHvRyrJHc3_h_7dlZ7Xg=": {
           "id": "ta1XN8oiMOJ6dZP9lPvphAmrHvRyrJHc3_h_7dlZ7Xg=",
@@ -15084,6 +15196,41 @@
           "queue": "SOLORANKED",
           "result": "WIN",
           "champion": "MissFortune"
+        },
+        "ta1XN8oiMOIfEfWqdJ8RsmjqndnvUThrilDmSGBSgh0=": {
+          "id": "ta1XN8oiMOIfEfWqdJ8RsmjqndnvUThrilDmSGBSgh0=",
+          "startAt": "2026-12-26T01:09:06.000Z",
+          "queue": "SOLORANKED",
+          "result": "WIN",
+          "champion": "MissFortune"
+        },
+        "ta1XN8oiMOKsmhc0zfjFT4UHtk9E8IcO3i6YpRhj-xE=": {
+          "id": "ta1XN8oiMOKsmhc0zfjFT4UHtk9E8IcO3i6YpRhj-xE=",
+          "startAt": "2026-12-26T00:33:57.000Z",
+          "queue": "SOLORANKED",
+          "result": "WIN",
+          "champion": "MissFortune"
+        },
+        "ta1XN8oiMOLZJsgGI-WrZduI_w07he4N9EvtF1IyRTU=": {
+          "id": "ta1XN8oiMOLZJsgGI-WrZduI_w07he4N9EvtF1IyRTU=",
+          "startAt": "2026-12-25T21:28:23.000Z",
+          "queue": "SOLORANKED",
+          "result": "LOSE",
+          "champion": "MissFortune"
+        },
+        "ta1XN8oiMOKKsPXZHbYbpro5eOL5b6IJ4iyWQgmFbS4=": {
+          "id": "ta1XN8oiMOKKsPXZHbYbpro5eOL5b6IJ4iyWQgmFbS4=",
+          "startAt": "2026-12-25T20:48:12.000Z",
+          "queue": "SOLORANKED",
+          "result": "WIN",
+          "champion": "MissFortune"
+        },
+        "ta1XN8oiMOI2bJSxJla3kbHGej89HDG6oYrduZCqR1Q=": {
+          "id": "ta1XN8oiMOI2bJSxJla3kbHGej89HDG6oYrduZCqR1Q=",
+          "startAt": "2026-12-24T23:57:24.000Z",
+          "queue": "SOLORANKED",
+          "result": "WIN",
+          "champion": "MissFortune"
         }
       },
       "matchCoverageWindows": [
@@ -15097,21 +15244,21 @@
         ],
         [
           1797198746000,
-          1798152413000
+          1798247346000
         ]
       ],
       "matchHistoryComplete": false,
       "matchHistoryStatus": "partial",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
       "sourceUpdatedAt": "2026-12-20T23:59:08+09:00",
-      "latestMatchAt": "2026-12-24T22:46:53.000Z",
+      "latestMatchAt": "2026-12-26T01:09:06.000Z",
       "topChampions": [
         {
           "id": "MissFortune",
           "name": "Miss Fortune",
           "icon": "https://ddragon.leagueoflegends.com/cdn/16.21.1/img/champion/MissFortune.png",
-          "games": 100,
-          "lastPlayedAt": "2026-12-24T00:29:03.000Z"
+          "games": 105,
+          "lastPlayedAt": "2026-12-26T01:09:06.000Z"
         },
         {
           "id": "Seraphine",
@@ -15131,28 +15278,28 @@
       "recentForm": [
         {
           "result": "V",
-          "startAt": "2026-12-23T23:19:57.000Z",
-          "champion": "MissFortune"
-        },
-        {
-          "result": "D",
-          "startAt": "2026-12-24T00:29:03.000Z",
+          "startAt": "2026-12-24T23:57:24.000Z",
           "champion": "MissFortune"
         },
         {
           "result": "V",
-          "startAt": "2026-12-24T21:11:32.000Z",
-          "champion": "Zyra"
+          "startAt": "2026-12-25T20:48:12.000Z",
+          "champion": "MissFortune"
         },
         {
           "result": "D",
-          "startAt": "2026-12-24T22:09:04.000Z",
-          "champion": "Brand"
+          "startAt": "2026-12-25T21:28:23.000Z",
+          "champion": "MissFortune"
         },
         {
-          "result": "D",
-          "startAt": "2026-12-24T22:46:53.000Z",
-          "champion": "Lux"
+          "result": "V",
+          "startAt": "2026-12-26T00:33:57.000Z",
+          "champion": "MissFortune"
+        },
+        {
+          "result": "V",
+          "startAt": "2026-12-26T01:09:06.000Z",
+          "champion": "MissFortune"
         }
       ],
       "rankChartAt": "2026-12-20T23:59:08+09:00"
@@ -15172,7 +15319,7 @@
         "seasonWins": 146,
         "seasonLosses": 125
       },
-      "lastSuccessAt": "2026-12-25T12:14:06.229Z",
+      "lastSuccessAt": "2026-12-26T11:41:48.215Z",
       "matchLedger": {
         "ta1XN8oiMOILwZBMQLMCsTdtRUrcQfchIcWPzisZ8QM=": {
           "id": "ta1XN8oiMOILwZBMQLMCsTdtRUrcQfchIcWPzisZ8QM=",
@@ -15421,7 +15568,7 @@
       ],
       "matchHistoryComplete": true,
       "matchHistoryStatus": "covered",
-      "matchHistoryReadAt": "2026-12-25T12:14:06.229Z",
+      "matchHistoryReadAt": "2026-12-26T11:41:48.215Z",
       "sourceUpdatedAt": "2026-12-25T09:06:12+09:00",
       "latestMatchAt": "2026-12-21T16:38:25.000Z",
       "topChampions": [
@@ -15873,5 +16020,5 @@
       "rankChartAt": "2026-11-09T04:14:34+09:00"
     }
   },
-  "lastRunAt": "2026-12-25T12:14:06.229Z"
+  "lastRunAt": "2026-12-26T11:41:48.215Z"
 }
