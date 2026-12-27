@@ -10550,6 +10550,87 @@
       "result": "D",
       "champion": "Smolder",
       "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOJlVG2_XmoWjaQ-bz0HA_PteQCB2X7tmR0=",
+      "playedAt": "2026-12-26T11:49:44.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOIIOHF9C_jQBzJc3SaLRZ4RqdRp_NuQufY=",
+      "playedAt": "2026-12-26T12:16:19.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Caitlyn",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOLS7YGvOv4nGYq2Jju4ySOXuMRR3MozucQ=",
+      "playedAt": "2026-12-26T12:39:43.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Caitlyn",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-05",
+      "id": "ta1XN8oiMOKyjY8seiMLl-1f_C7tMyDLg3SsjT3UbNI=",
+      "playedAt": "2026-12-26T14:34:31.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Smolder",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOKltGa99YYCATVXUiBG1IzgKHhAICFCpQ8=",
+      "playedAt": "2026-12-26T15:34:56.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Caitlyn",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOJMdUBOQT_8S6kiEwsk-_LksGLZlZqnDh4=",
+      "playedAt": "2026-12-26T16:14:22.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Yunara",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-11",
+      "id": "ta1XN8oiMOJWIu4_7HLSZwUKXLgsx0AyfAmJBtoMYk0=",
+      "playedAt": "2026-12-26T20:29:06.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-05",
+      "id": "ta1XN8oiMOJErmjJ9E3p0SyLChpm8NjB9OOHbWrZUZQ=",
+      "playedAt": "2026-12-27T00:23:56.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Smolder",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOLnYmxwtnuk0X00SSjtInThXJrXCKXNGEI=",
+      "playedAt": "2026-12-27T00:40:35.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "Smolder",
+      "source": "opgg-structured-history"
     }
   ]
 }
