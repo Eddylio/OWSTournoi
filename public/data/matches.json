@@ -10985,10 +10985,37 @@
     },
     {
       "playerId": "joueur-15",
+      "id": "ta1XN8oiMOJMshcJwT8GXxUN5ekboTDP9sihcySYP_g=",
+      "playedAt": "2026-12-30T00:58:11.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Quinn",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOKwLvDeTY6Xl9Z9ZSHl7G46uDXsDGbW57g=",
+      "playedAt": "2026-12-30T01:32:43.000Z",
+      "queueId": 420,
+      "result": "V",
+      "champion": "Quinn",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
       "id": "ta1XN8oiMOL7pIZk-eX0-OQoAzx07TfoIJFRUpH_rT8=",
       "playedAt": "2026-12-30T02:11:08.000Z",
       "queueId": 420,
       "result": "V",
+      "champion": "Quinn",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
+      "id": "ta1XN8oiMOJthKqA0AFGYVTNJ8vUqVmt2Bs0eSdvT-s=",
+      "playedAt": "2026-12-30T02:54:34.000Z",
+      "queueId": 420,
+      "result": "D",
       "champion": "Quinn",
       "source": "opgg-structured-history"
     },
