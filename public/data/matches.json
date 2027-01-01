@@ -11075,6 +11075,15 @@
     },
     {
       "playerId": "joueur-15",
+      "id": "ta1XN8oiMOJEn7AJCWNt4NOqpWei5HcRsi2Nqiv8jmA=",
+      "playedAt": "2026-12-30T16:44:29.000Z",
+      "queueId": 420,
+      "result": "D",
+      "champion": "MissFortune",
+      "source": "opgg-structured-history"
+    },
+    {
+      "playerId": "joueur-15",
       "id": "ta1XN8oiMOL_S4s-PiiUuqzfyq_R0KsYsRpIbFjkUL8=",
       "playedAt": "2026-12-30T17:29:35.000Z",
       "queueId": 420,
