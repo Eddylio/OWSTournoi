@@ -1,7 +1,7 @@
 {
   "eventName": "SOLOQ SPRINT",
   "source": "opgg",
-  "updatedAt": "2027-01-01T13:40:09.553Z",
+  "updatedAt": "2027-01-02T12:15:08.496Z",
   "startAt": "2026-10-31T22:17:00.000Z",
   "players": [
     {
@@ -93,7 +93,7 @@
         "sourceUrl": "https://op.gg/nl/lol/summoners/euw/taudinico-EUW",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-03",
@@ -184,7 +184,7 @@
         "sourceUrl": "https://op.gg/ru/lol/summoners/euw/Ciron-EUW",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-04",
@@ -275,7 +275,7 @@
         "sourceUrl": "https://op.gg/tr/lol/summoners/EUW/RespectezVosSupp-EUWFR",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-05",
@@ -366,7 +366,7 @@
         "sourceUrl": "https://op.gg/ro/lol/leaderboards/tier?region=euw&summoner=tomat0carryu-carry&tier=all&type=ladder",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-06",
@@ -457,7 +457,7 @@
         "sourceUrl": "https://op.gg/fr/lol/summoners/euw/KC%20FuFuu-EUW",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-07",
@@ -529,7 +529,7 @@
       ],
       "matchHistoryStatus": "partial",
       "sourceUpdatedAt": "2027-01-01T13:42:57+09:00",
-      "latestMatchAt": "2026-12-30T21:21:18.000Z",
+      "latestMatchAt": "2027-01-01T17:29:52.000Z",
       "trackerStartsAt": "2026-10-31T22:17:00.000Z",
       "rankPending": false,
       "status": "ok",
@@ -548,7 +548,7 @@
         "sourceUrl": "https://op.gg/da/lol/summoners/euw/sofino-EUW",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-09",
@@ -639,7 +639,7 @@
         "sourceUrl": "https://op.gg/es/lol/summoners/euw/Exterminateur-OTP",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-10",
@@ -675,7 +675,7 @@
       "baselineLp": 7,
       "opggUrl": "https://op.gg/fr/lol/summoners/euw/HEC%CE%9BD%C3%98TH-BSKR",
       "indexedReport": null,
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-11",
@@ -687,21 +687,21 @@
       "score": 1985,
       "baselineScore": 1772,
       "baselineKnown": true,
-      "lpPending": false,
+      "lpPending": true,
       "rankObservedAt": "2027-01-01T13:43:27+09:00",
       "verifiedRankSource": null,
-      "lpDelta": 213,
-      "games": 145,
-      "wins": 75,
-      "losses": 70,
-      "winrate": 51.7,
+      "lpDelta": null,
+      "games": 148,
+      "wins": 77,
+      "losses": 71,
+      "winrate": 52,
       "topChampions": [
         {
           "id": "MissFortune",
           "name": "Miss Fortune",
           "icon": "https://ddragon.leagueoflegends.com/cdn/16.21.1/img/champion/MissFortune.png",
-          "games": 49,
-          "lastPlayedAt": "2026-12-27T17:40:56.000Z"
+          "games": 51,
+          "lastPlayedAt": "2027-01-01T20:31:26.000Z"
         },
         {
           "id": "Caitlyn",
@@ -714,26 +714,11 @@
           "id": "Yunara",
           "name": "Yunara",
           "icon": "https://ddragon.leagueoflegends.com/cdn/16.21.1/img/champion/Yunara.png",
-          "games": 26,
-          "lastPlayedAt": "2026-12-26T16:14:22.000Z"
+          "games": 27,
+          "lastPlayedAt": "2027-01-02T11:46:51.000Z"
         }
       ],
       "recentForm": [
-        {
-          "result": "V",
-          "startAt": "2026-12-27T17:40:56.000Z",
-          "champion": "MissFortune"
-        },
-        {
-          "result": "V",
-          "startAt": "2026-12-27T19:49:01.000Z",
-          "champion": "Caitlyn"
-        },
-        {
-          "result": "V",
-          "startAt": "2026-12-27T20:36:28.000Z",
-          "champion": "Jhin"
-        },
         {
           "result": "D",
           "startAt": "2026-12-27T21:20:54.000Z",
@@ -743,11 +728,26 @@
           "result": "V",
           "startAt": "2026-12-31T16:43:25.000Z",
           "champion": "Jinx"
+        },
+        {
+          "result": "V",
+          "startAt": "2027-01-01T19:51:14.000Z",
+          "champion": "MissFortune"
+        },
+        {
+          "result": "D",
+          "startAt": "2027-01-01T20:31:26.000Z",
+          "champion": "MissFortune"
+        },
+        {
+          "result": "V",
+          "startAt": "2027-01-02T11:46:51.000Z",
+          "champion": "Yunara"
         }
       ],
       "matchHistoryStatus": "covered",
       "sourceUpdatedAt": "2027-01-01T13:43:27+09:00",
-      "latestMatchAt": "2026-12-31T16:43:25.000Z",
+      "latestMatchAt": "2027-01-02T11:46:51.000Z",
       "trackerStartsAt": "2026-10-31T22:17:00.000Z",
       "rankPending": false,
       "status": "ok",
@@ -766,7 +766,7 @@
         "sourceUrl": "https://op.gg/ja/lol/leaderboards/tier?page=9444&region=euw&tier=all&type=ladder",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-12",
@@ -809,7 +809,7 @@
         "sourceUrl": "https://op.gg/zh-cn/lol/leaderboards/tier?page=18653&region=euw&tier=all&type=ladder",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-13",
@@ -817,25 +817,25 @@
       "tagLine": "EUW",
       "tier": "MASTER",
       "division": null,
-      "lp": 315,
-      "score": 3115,
+      "lp": 345,
+      "score": 3145,
       "baselineScore": 2505,
       "baselineKnown": true,
       "lpPending": false,
-      "rankObservedAt": "2026-12-28T05:08:29+09:00",
+      "rankObservedAt": "2027-01-02T12:05:44+09:00",
       "verifiedRankSource": null,
-      "lpDelta": 610,
-      "games": 106,
-      "wins": 63,
-      "losses": 43,
-      "winrate": 59.4,
+      "lpDelta": 640,
+      "games": 109,
+      "wins": 65,
+      "losses": 44,
+      "winrate": 59.6,
       "topChampions": [
         {
           "id": "RekSai",
           "name": "Rek'Sai",
           "icon": "https://ddragon.leagueoflegends.com/cdn/16.21.1/img/champion/RekSai.png",
-          "games": 90,
-          "lastPlayedAt": "2026-12-27T18:59:15.000Z"
+          "games": 91,
+          "lastPlayedAt": "2027-01-01T17:32:05.000Z"
         },
         {
           "id": "Gwen",
@@ -848,26 +848,11 @@
           "id": "Belveth",
           "name": "Bel'Veth",
           "icon": "https://ddragon.leagueoflegends.com/cdn/16.21.1/img/champion/Belveth.png",
-          "games": 3,
-          "lastPlayedAt": "2026-12-27T20:06:38.000Z"
+          "games": 4,
+          "lastPlayedAt": "2027-01-01T16:54:45.000Z"
         }
       ],
       "recentForm": [
-        {
-          "result": "D",
-          "startAt": "2026-12-27T17:45:26.000Z",
-          "champion": "RekSai"
-        },
-        {
-          "result": "V",
-          "startAt": "2026-12-27T18:23:17.000Z",
-          "champion": "Belveth"
-        },
-        {
-          "result": "D",
-          "startAt": "2026-12-27T18:59:15.000Z",
-          "champion": "RekSai"
-        },
         {
           "result": "V",
           "startAt": "2026-12-27T19:34:41.000Z",
@@ -877,11 +862,26 @@
           "result": "D",
           "startAt": "2026-12-27T20:06:38.000Z",
           "champion": "Belveth"
+        },
+        {
+          "result": "V",
+          "startAt": "2027-01-01T16:54:45.000Z",
+          "champion": "Belveth"
+        },
+        {
+          "result": "D",
+          "startAt": "2027-01-01T17:32:05.000Z",
+          "champion": "RekSai"
+        },
+        {
+          "result": "V",
+          "startAt": "2027-01-01T18:02:43.000Z",
+          "champion": "Shyvana"
         }
       ],
       "matchHistoryStatus": "partial",
-      "sourceUpdatedAt": "2027-01-01T03:18:12+09:00",
-      "latestMatchAt": "2027-01-01T01:32:22.000Z",
+      "sourceUpdatedAt": "2027-01-02T12:05:44+09:00",
+      "latestMatchAt": "2027-01-01T21:54:48.000Z",
       "trackerStartsAt": "2026-10-31T22:17:00.000Z",
       "rankPending": false,
       "status": "ok",
@@ -900,7 +900,7 @@
         "sourceUrl": "https://op.gg/lol/leaderboards/tier?region=euw&summoner=Rio404-EUW&tier=all&type=ladder",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-14",
@@ -991,7 +991,7 @@
         "sourceUrl": "https://op.gg/lol/leaderboards/tier?region=euw&summoner=Rio404-EUW&tier=all&type=ladder",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-15",
@@ -1075,7 +1075,7 @@
       "baselineLp": 24,
       "opggUrl": "https://op.gg/fr/lol/summoners/euw/ShadowPhen-1005",
       "indexedReport": null,
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     },
     {
       "id": "joueur-16",
@@ -1166,7 +1166,7 @@
         "sourceUrl": "https://op.gg/de/lol/leaderboards/tier?page=361&region=euw&tier=all&type=ladder",
         "method": "Moteur de recherche, sans rafraîchissement forcé de la fiche"
       },
-      "lastSuccessAt": "2027-01-01T13:40:09.553Z"
+      "lastSuccessAt": "2027-01-02T12:15:08.496Z"
     }
   ],
   "collectionNote": "OP.GG, consultation des pages publiques seulement. Aucun rafraîchissement forcé. Victoires et défaites SoloQ comptées par identifiant de partie depuis le 31/10/2026 à 23:17 Paris. Historique partiel signalé si les pages ne couvrent pas toute la période."
